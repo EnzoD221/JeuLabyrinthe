@@ -1,0 +1,18 @@
+nbLignes: 9
+nbColonnes: 15
+joueur:
+  ordonnee: 1
+  abscisse: 1
+drapeau:
+  ordonnee: 7
+  abscisse: 13
+grille: |
+  ###############
+  #     #     # #
+  ##### ### # #M#
+  #   # #   # # #
+  # # # # ### # #
+  # # #  P# #   #
+  # # ##### ### #
+  # #           #
+  ###############

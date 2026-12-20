@@ -1,0 +1,47 @@
+=== CAPTURE THE FLAG : REGLES DU JEU ===
+
+HISTOIRE : LE DRAPEAU DE LA CITADELLE
+  Le royaume a perdu son etendard, cache au fond d'une citadelle en labyrinthe.
+  Deux ecuyers rivaux, X et Y, s'y glissent : le premier qui le rapporte sera
+  fait chevalier. Des sentinelles patrouillent, des pieges protegent les
+  couloirs, et la nuit les torches eclairent a peine leurs pieds.
+
+  Niveau 1 : les remparts. La citadelle semble deserte.
+  Niveau 2 : la cour. Une premiere sentinelle monte la garde.
+  Niveau 3 : l'armurerie. Une porte verrouillee barre le passage.
+  Niveau 4 : la tour de guet. Deux sentinelles veillent.
+  Niveau 5 : le donjon. L'etendard est la, bien garde.
+
+BUT
+  Atteindre le drapeau O en faisant le moins de coups possible.
+  A deux joueurs, le premier arrive au drapeau gagne (course).
+
+TOUCHES (minuscules ou majuscules, sans Entree)
+  Joueur 1 : a = gauche, z = haut, e = droite, s = bas
+  Joueur 2 : j = gauche, i = haut, l = droite, k = bas
+  Les touches du joueur 1 et les symboles X et O se changent dans config.yaml.
+
+SYMBOLES
+  X joueur 1    Y joueur 2    O drapeau    # mur
+  M garde       K cle         D porte      P piege (p la nuit)
+  . case cachee par le brouillard
+
+COUPS
+  Chaque deplacement reussi compte 1 coup.
+  Un mur, un bord, une porte sans cle ou une touche inconnue ne compte pas.
+
+PIEGES ET CLES
+  P : marcher dessus le jour ajoute 5 coups. La nuit il est inactif (p).
+  K : ramasser la cle. D : la porte s'ouvre avec une cle (1 cle = 1 porte).
+
+GARDES
+  Apres chaque coup, chaque garde bouge d'une case. S'il voit un joueur
+  (meme ligne ou colonne, 4 cases maximum, sans mur entre eux) il le poursuit,
+  sinon il se deplace au hasard. Pas de garde dans un labyrinthe aleatoire.
+  Contact : +5 coups et retour a la case de depart.
+
+JOUR, NUIT ET BROUILLARD
+  On voit a 3 cases le jour et 1 case la nuit. Changement tous les 10 tours.
+
+SCORES
+  A la fin, saisir un pseudo. Les 10 meilleurs sont gardes dans scores.yaml.
